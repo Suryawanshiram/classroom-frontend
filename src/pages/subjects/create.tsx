@@ -1,7 +1,7 @@
 import React from "react";
 
-const SubjectCreate = () => {
-  return <div>SubjectCreate</div>;
+const SubjectsCreate = () => {
+  return <div>SubjectsCreate</div>;
 };
 
-export default SubjectCreate;
+export default SubjectsCreate;
