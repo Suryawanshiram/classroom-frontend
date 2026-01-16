@@ -83,7 +83,7 @@ export function DataTable<TData extends BaseRecord>({
       <div ref={tableContainerRef} className={cn("rounded-md", "border")}>
         <Table ref={tableRef} style={{ tableLayout: "fixed", width: "100%" }}>
           <TableHeader>
-            {getHeaderGroups().map((headerGroup) => (
+            {getHeaderGroups()?.map((headerGroup) => (
               <TableRow key={headerGroup.id}>
                 {headerGroup.headers.map((header) => {
                   const isPlaceholder = header.isPlaceholder;
